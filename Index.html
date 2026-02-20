@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPN Mini App</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #f0f4f8, #d9e2ec);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+  .container {
+    width: 90%;
+    max-width: 600px;
+    margin-top: 50px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 30px;
+    animation: slideDown 1s ease;
+  }
+  @keyframes slideDown {
+    0% { transform: translateY(-50px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  h1 {
+    text-align: center;
+    color: #2c3e50;
+  }
+  p {
+    text-align: center;
+    color: #34495e;
+    font-size: 16px;
+  }
+  .card {
+    background: #f7f9fc;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  }
+  .card h2 {
+    margin: 0;
+    color: #1d3557;
+  }
+  .card p {
+    font-size: 14px;
+    color: #495057;
+  }
+  .btn {
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px 5px 0 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .btn:hover {
+    background: #45a049;
+  }
+  .free {
+    background: #ff9800;
+  }
+  .free:hover {
+    background: #e68a00;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🚀 Добро пожаловать в VPN Mini App</h1>
+  <p>Попробуйте 3 дня бесплатно!</p>
+  
+  <div class="card">
+    <h2>Бесплатный тест (3 дня)</h2>
+    <p>Скорость: 100 Mbps</p>
+    <p>Доступ к серверам: Европа и США</p>
+    <a class="btn free" href="https://hirbilon.net/open?sub_url=https://g3.hirbilon.net:443/yessub/p5ln8k1qld9nf0sa" target="_blank">Попробовать бесплатно</a>
+  </div>
+
+  <div class="card">
+    <h2>1 месяц</h2>
+    <p>Скорость: 500 Mbps</p>
+    <p>Серверы: Европа, США, Азия</p>
+    <p>Цена: 5$</p>
+    <a class="btn" href="https://www.sberbank.ru/ru/choise_bank?requisiteNumber=79990402614&bankCode=100000000111" target="_blank">💳 Купить</a>
+  </div>
+
+  <div class="card">
+    <h2>3 месяца</h2>
+    <p>Скорость: 1 Gbps</p>
+    <p>Серверы: Европа, США, Азия</p>
+    <p>Цена: 12$</p>
+    <a class="btn" href="https://www.sberbank.ru/ru/choise_bank?requisiteNumber=79990402614&bankCode=100000000111" target="_blank">💳 Купить</a>
+  </div>
+
+  <div class="card">
+    <h2>1 год</h2>
+    <p>Скорость: 1 Gbps + приоритетный доступ</p>
+    <p>Серверы: Европа, США, Азия</p>
+    <p>Цена: 40$</p>
+    <a class="btn" href="https://www.sberbank.ru/ru/choise_bank?requisiteNumber=79990402614&bankCode=100000000111" target="_blank">💳 Купить</a>
+  </div>
+</div>
+
+<script>
+  // Авто scroll к верху при загрузке
+  window.onload = () => window.scrollTo(0, 0);
+</script>
+</body>
+</html>
